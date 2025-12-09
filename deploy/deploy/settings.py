@@ -25,7 +25,7 @@ SECRET_KEY = 'django-insecure-8i$205eelhff=(%&%i*7=8f4c#t+@-f#x+^$_$a6qm$mh*u0@n
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = []
+ALLOWED_HOSTS = ['basicapp-cydu.onrender.com']
 
 
 # Application definition
